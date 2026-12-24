@@ -1,0 +1,24 @@
+{
+  "_id": { "$oid": "6769a1b2c3d4e5f6a7b80101" },
+  "schemaVersion": 1,
+  "fullName": "Aidos Jambulatov",
+  "email": "aidos@astanait.edu.kz",
+  "phone": "+77072223344",
+  "addresses": [
+    {
+      "label": "Home",
+      "street": "Mangilik El Ave 55/11",
+      "apartment": "Apt 48",
+      "city": "Astana",
+      "isDefault": true
+    },
+    {
+      "label": "University",
+      "street": "Mangilik El Ave C1",
+      "apartment": "Block C1 Entrance",
+      "city": "Astana",
+      "isDefault": false
+    }
+  ],
+  "createdAt": { "$date": "2026-02-10T12:30:00Z" }
+}

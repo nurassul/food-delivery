@@ -1,0 +1,13 @@
+{
+  "_id": { "$oid": "6769a1b2c3d4e5f6a7b80201" },
+  "schemaVersion": 1,
+  "fullName": "Nurassyl Zhangabergen",
+  "phone": "+77028889900",
+  "vehicleType": "bike",
+  "status": "busy",
+  "ratingSum": 1960,
+  "ratingCount": 400,
+  "ratingAvg": 4.9,
+  "completedDeliveries": 412,
+  "createdAt": { "$date": "2026-01-20T08:15:00Z" }
+}

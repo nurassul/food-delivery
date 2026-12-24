@@ -1,0 +1,57 @@
+{
+  "_id": { 
+    "$oid": "6769a1b2c3d4e5f6a7b80001" 
+  },
+  "schemaVersion": 1,
+  "name": "Qazaq Gourmet Kitchen",
+  "cuisine": ["Kazakh", "Grill"],
+  "city": "Astana",
+  "address": "Kabanbay Batyr Ave 42, Astana",
+  "phone": "+77015551234",
+  "isOpen": true,
+  "deliveryFee": { 
+    "$numberDecimal": "600.00" 
+  },
+  "ratingSum": 1495,
+  "ratingCount": 318,
+  "ratingAvg": 4.7,
+  "totalOrders": 1240,
+  "menuItems": [
+    {
+      "itemId": { 
+        "$oid": "6769a1b2c3d4e5f6a7b81001" 
+      },
+      "name": "Beshbarmak Classic",
+      "category": "Main",
+      "price": { 
+        "$numberDecimal": "4200.00" 
+      },
+      "isAvailable": true
+    },
+    {
+      "itemId": { 
+        "$oid": "6769a1b2c3d4e5f6a7b81002" 
+      },
+      "name": "Baursak Portion (8 pcs)",
+      "category": "Sides",
+      "price": { 
+        "$numberDecimal": "950.00" 
+      },
+      "isAvailable": true
+    },
+    {
+      "itemId": { 
+        "$oid": "6769a1b2c3d4e5f6a7b81003" 
+      },
+      "name": "Tashkent Tea Pot",
+      "category": "Drinks",
+      "price": { 
+        "$numberDecimal": "1100.00" 
+      },
+      "isAvailable": true
+    }
+  ],
+  "createdAt": { 
+    "$date": "2026-01-15T09:00:00Z" 
+  }
+}
