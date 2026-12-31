@@ -1,0 +1,8309 @@
+[
+  {
+    "_id": {
+      "$oid": "6769a1b2c3d4e5f6a7b80001"
+    },
+    "schemaVersion": 1,
+    "name": "Qazaq Gourmet Kitchen",
+    "cuisine": [
+      "Kazakh",
+      "Grill"
+    ],
+    "city": "Astana",
+    "address": "Kabanbay Batyr Ave 42, Astana",
+    "phone": "+77015551234",
+    "isOpen": true,
+    "deliveryFee": {
+      "$numberDecimal": "600.00"
+    },
+    "ratingSum": 319,
+    "ratingCount": 75,
+    "ratingAvg": 4.25,
+    "totalOrders": 128,
+    "menuItems": [
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81001"
+        },
+        "name": "Beshbarmak Classic",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "4200.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81002"
+        },
+        "name": "Baursak Portion (8 pcs)",
+        "category": "Sides",
+        "price": {
+          "$numberDecimal": "950.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81003"
+        },
+        "name": "Tashkent Tea Pot",
+        "category": "Drinks",
+        "price": {
+          "$numberDecimal": "1100.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81004"
+        },
+        "name": "Kuyrdak Lamb",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3600.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81005"
+        },
+        "name": "Manty Beef (5 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2600.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81006"
+        },
+        "name": "Sorpa Lamb Broth",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "1600.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81007"
+        },
+        "name": "Lamb Shashlik Skewer",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81008"
+        },
+        "name": "Beef Lula Kebab",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2200.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81009"
+        },
+        "name": "Plov Tashkent Style",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2800.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8100a"
+        },
+        "name": "Lagman Hand-Pulled",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2700.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8100b"
+        },
+        "name": "Margherita Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3200.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8100c"
+        },
+        "name": "Pepperoni Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3800.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8100d"
+        },
+        "name": "Double Cheeseburger",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2750.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8100e"
+        },
+        "name": "Chicken Shawarma",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "1650.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8100f"
+        },
+        "name": "Philadelphia Roll (8 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81010"
+        },
+        "name": "Beef Ramen Bowl",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "3200.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81011"
+        },
+        "name": "Greek Salad",
+        "category": "Salads",
+        "price": {
+          "$numberDecimal": "1950.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81012"
+        },
+        "name": "Caesar Salad",
+        "category": "Salads",
+        "price": {
+          "$numberDecimal": "2300.00"
+        },
+        "isAvailable": true
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-01-15T09:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6769a1b2c3d4e5f6a7b80002"
+    },
+    "schemaVersion": 1,
+    "name": "Steppe Fire Tandoor",
+    "cuisine": [
+      "Kazakh",
+      "Uzbek",
+      "Grill"
+    ],
+    "city": "Astana",
+    "address": "Kabanbay Batyr Ave 14, Astana",
+    "phone": "+77015550111",
+    "isOpen": true,
+    "deliveryFee": {
+      "$numberDecimal": "550.00"
+    },
+    "ratingSum": 85,
+    "ratingCount": 19,
+    "ratingAvg": 4.47,
+    "totalOrders": 39,
+    "menuItems": [
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81013"
+        },
+        "name": "Beshbarmak Classic",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "4500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81014"
+        },
+        "name": "Baursak Portion (8 pcs)",
+        "category": "Sides",
+        "price": {
+          "$numberDecimal": "1250.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81015"
+        },
+        "name": "Tashkent Tea Pot",
+        "category": "Drinks",
+        "price": {
+          "$numberDecimal": "1200.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81016"
+        },
+        "name": "Kuyrdak Lamb",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81017"
+        },
+        "name": "Manty Beef (5 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2600.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81018"
+        },
+        "name": "Sorpa Lamb Broth",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "1400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81019"
+        },
+        "name": "Lamb Shashlik Skewer",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8101a"
+        },
+        "name": "Beef Lula Kebab",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2300.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8101b"
+        },
+        "name": "Plov Tashkent Style",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8101c"
+        },
+        "name": "Lagman Hand-Pulled",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2600.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8101d"
+        },
+        "name": "Margherita Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3200.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8101e"
+        },
+        "name": "Pepperoni Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3600.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8101f"
+        },
+        "name": "Double Cheeseburger",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2550.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81020"
+        },
+        "name": "Chicken Shawarma",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "1650.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81021"
+        },
+        "name": "Philadelphia Roll (8 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3400.00"
+        },
+        "isAvailable": true
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-01-16T09:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6769a1b2c3d4e5f6a7b80003"
+    },
+    "schemaVersion": 1,
+    "name": "Astana Plov House",
+    "cuisine": [
+      "Uzbek",
+      "Kazakh"
+    ],
+    "city": "Astana",
+    "address": "Turan Ave 28, Astana",
+    "phone": "+77015550222",
+    "isOpen": true,
+    "deliveryFee": {
+      "$numberDecimal": "500.00"
+    },
+    "ratingSum": 48,
+    "ratingCount": 11,
+    "ratingAvg": 4.36,
+    "totalOrders": 20,
+    "menuItems": [
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81022"
+        },
+        "name": "Beshbarmak Classic",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "4000.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81023"
+        },
+        "name": "Baursak Portion (8 pcs)",
+        "category": "Sides",
+        "price": {
+          "$numberDecimal": "1250.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81024"
+        },
+        "name": "Tashkent Tea Pot",
+        "category": "Drinks",
+        "price": {
+          "$numberDecimal": "1100.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81025"
+        },
+        "name": "Kuyrdak Lamb",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81026"
+        },
+        "name": "Manty Beef (5 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81027"
+        },
+        "name": "Sorpa Lamb Broth",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "1900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81028"
+        },
+        "name": "Lamb Shashlik Skewer",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2700.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81029"
+        },
+        "name": "Beef Lula Kebab",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8102a"
+        },
+        "name": "Plov Tashkent Style",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2700.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8102b"
+        },
+        "name": "Lagman Hand-Pulled",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2900.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8102c"
+        },
+        "name": "Margherita Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8102d"
+        },
+        "name": "Pepperoni Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3600.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8102e"
+        },
+        "name": "Double Cheeseburger",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2950.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8102f"
+        },
+        "name": "Chicken Shawarma",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "1950.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81030"
+        },
+        "name": "Philadelphia Roll (8 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3300.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81031"
+        },
+        "name": "Beef Ramen Bowl",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "3000.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81032"
+        },
+        "name": "Greek Salad",
+        "category": "Salads",
+        "price": {
+          "$numberDecimal": "2150.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81033"
+        },
+        "name": "Caesar Salad",
+        "category": "Salads",
+        "price": {
+          "$numberDecimal": "2600.00"
+        },
+        "isAvailable": true
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-01-17T09:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6769a1b2c3d4e5f6a7b80004"
+    },
+    "schemaVersion": 1,
+    "name": "Saryarka Burgers",
+    "cuisine": [
+      "Burgers",
+      "Fast Food"
+    ],
+    "city": "Astana",
+    "address": "Dostyk St 17, Astana",
+    "phone": "+77015550333",
+    "isOpen": true,
+    "deliveryFee": {
+      "$numberDecimal": "650.00"
+    },
+    "ratingSum": 54,
+    "ratingCount": 13,
+    "ratingAvg": 4.15,
+    "totalOrders": 21,
+    "menuItems": [
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81034"
+        },
+        "name": "Beshbarmak Classic",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "4200.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81035"
+        },
+        "name": "Baursak Portion (8 pcs)",
+        "category": "Sides",
+        "price": {
+          "$numberDecimal": "1050.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81036"
+        },
+        "name": "Tashkent Tea Pot",
+        "category": "Drinks",
+        "price": {
+          "$numberDecimal": "900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81037"
+        },
+        "name": "Kuyrdak Lamb",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81038"
+        },
+        "name": "Manty Beef (5 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2500.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81039"
+        },
+        "name": "Sorpa Lamb Broth",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "1700.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8103a"
+        },
+        "name": "Lamb Shashlik Skewer",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2200.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8103b"
+        },
+        "name": "Beef Lula Kebab",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2200.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8103c"
+        },
+        "name": "Plov Tashkent Style",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3000.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8103d"
+        },
+        "name": "Lagman Hand-Pulled",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2800.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8103e"
+        },
+        "name": "Margherita Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8103f"
+        },
+        "name": "Pepperoni Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "4100.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81040"
+        },
+        "name": "Double Cheeseburger",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2550.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81041"
+        },
+        "name": "Chicken Shawarma",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "1950.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81042"
+        },
+        "name": "Philadelphia Roll (8 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3200.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81043"
+        },
+        "name": "Beef Ramen Bowl",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "3400.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81044"
+        },
+        "name": "Greek Salad",
+        "category": "Salads",
+        "price": {
+          "$numberDecimal": "1750.00"
+        },
+        "isAvailable": true
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-01-18T09:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6769a1b2c3d4e5f6a7b80005"
+    },
+    "schemaVersion": 1,
+    "name": "Mangilik Pizza Lab",
+    "cuisine": [
+      "Pizza",
+      "Italian"
+    ],
+    "city": "Astana",
+    "address": "Syganak St 99, Astana",
+    "phone": "+77015550444",
+    "isOpen": true,
+    "deliveryFee": {
+      "$numberDecimal": "700.00"
+    },
+    "ratingSum": 38,
+    "ratingCount": 8,
+    "ratingAvg": 4.75,
+    "totalOrders": 19,
+    "menuItems": [
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81045"
+        },
+        "name": "Beshbarmak Classic",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "4500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81046"
+        },
+        "name": "Baursak Portion (8 pcs)",
+        "category": "Sides",
+        "price": {
+          "$numberDecimal": "850.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81047"
+        },
+        "name": "Tashkent Tea Pot",
+        "category": "Drinks",
+        "price": {
+          "$numberDecimal": "1300.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81048"
+        },
+        "name": "Kuyrdak Lamb",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81049"
+        },
+        "name": "Manty Beef (5 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8104a"
+        },
+        "name": "Sorpa Lamb Broth",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "1700.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8104b"
+        },
+        "name": "Lamb Shashlik Skewer",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8104c"
+        },
+        "name": "Beef Lula Kebab",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2200.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8104d"
+        },
+        "name": "Plov Tashkent Style",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2700.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8104e"
+        },
+        "name": "Lagman Hand-Pulled",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2600.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8104f"
+        },
+        "name": "Margherita Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81050"
+        },
+        "name": "Pepperoni Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3600.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81051"
+        },
+        "name": "Double Cheeseburger",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3050.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81052"
+        },
+        "name": "Chicken Shawarma",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "1450.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81053"
+        },
+        "name": "Philadelphia Roll (8 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81054"
+        },
+        "name": "Beef Ramen Bowl",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "3200.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81055"
+        },
+        "name": "Greek Salad",
+        "category": "Salads",
+        "price": {
+          "$numberDecimal": "1750.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81056"
+        },
+        "name": "Caesar Salad",
+        "category": "Salads",
+        "price": {
+          "$numberDecimal": "2100.00"
+        },
+        "isAvailable": true
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-01-19T09:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6769a1b2c3d4e5f6a7b80006"
+    },
+    "schemaVersion": 1,
+    "name": "Nomad Ramen Bar",
+    "cuisine": [
+      "Japanese",
+      "Asian"
+    ],
+    "city": "Astana",
+    "address": "Kunayev St 109, Astana",
+    "phone": "+77015550555",
+    "isOpen": true,
+    "deliveryFee": {
+      "$numberDecimal": "750.00"
+    },
+    "ratingSum": 28,
+    "ratingCount": 6,
+    "ratingAvg": 4.67,
+    "totalOrders": 16,
+    "menuItems": [
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81057"
+        },
+        "name": "Beshbarmak Classic",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "4000.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81058"
+        },
+        "name": "Baursak Portion (8 pcs)",
+        "category": "Sides",
+        "price": {
+          "$numberDecimal": "850.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81059"
+        },
+        "name": "Tashkent Tea Pot",
+        "category": "Drinks",
+        "price": {
+          "$numberDecimal": "1000.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8105a"
+        },
+        "name": "Kuyrdak Lamb",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3700.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8105b"
+        },
+        "name": "Manty Beef (5 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8105c"
+        },
+        "name": "Sorpa Lamb Broth",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "1700.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8105d"
+        },
+        "name": "Lamb Shashlik Skewer",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8105e"
+        },
+        "name": "Beef Lula Kebab",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8105f"
+        },
+        "name": "Plov Tashkent Style",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2700.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81060"
+        },
+        "name": "Lagman Hand-Pulled",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81061"
+        },
+        "name": "Margherita Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81062"
+        },
+        "name": "Pepperoni Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3600.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81063"
+        },
+        "name": "Double Cheeseburger",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2550.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81064"
+        },
+        "name": "Chicken Shawarma",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "1550.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81065"
+        },
+        "name": "Philadelphia Roll (8 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3300.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81066"
+        },
+        "name": "Beef Ramen Bowl",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "3200.00"
+        },
+        "isAvailable": true
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-01-20T09:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6769a1b2c3d4e5f6a7b80007"
+    },
+    "schemaVersion": 1,
+    "name": "Turan Sushi Express",
+    "cuisine": [
+      "Japanese",
+      "Sushi"
+    ],
+    "city": "Astana",
+    "address": "Saraishyk St 104, Astana",
+    "phone": "+77015550666",
+    "isOpen": true,
+    "deliveryFee": {
+      "$numberDecimal": "600.00"
+    },
+    "ratingSum": 39,
+    "ratingCount": 8,
+    "ratingAvg": 4.88,
+    "totalOrders": 13,
+    "menuItems": [
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81067"
+        },
+        "name": "Beshbarmak Classic",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "4100.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81068"
+        },
+        "name": "Baursak Portion (8 pcs)",
+        "category": "Sides",
+        "price": {
+          "$numberDecimal": "1150.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81069"
+        },
+        "name": "Tashkent Tea Pot",
+        "category": "Drinks",
+        "price": {
+          "$numberDecimal": "1300.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8106a"
+        },
+        "name": "Kuyrdak Lamb",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8106b"
+        },
+        "name": "Manty Beef (5 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8106c"
+        },
+        "name": "Sorpa Lamb Broth",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "1600.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8106d"
+        },
+        "name": "Lamb Shashlik Skewer",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8106e"
+        },
+        "name": "Beef Lula Kebab",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2300.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8106f"
+        },
+        "name": "Plov Tashkent Style",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2800.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81070"
+        },
+        "name": "Lagman Hand-Pulled",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81071"
+        },
+        "name": "Margherita Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81072"
+        },
+        "name": "Pepperoni Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3600.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81073"
+        },
+        "name": "Double Cheeseburger",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2650.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81074"
+        },
+        "name": "Chicken Shawarma",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "1750.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81075"
+        },
+        "name": "Philadelphia Roll (8 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3600.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81076"
+        },
+        "name": "Beef Ramen Bowl",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "3300.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81077"
+        },
+        "name": "Greek Salad",
+        "category": "Salads",
+        "price": {
+          "$numberDecimal": "2250.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81078"
+        },
+        "name": "Caesar Salad",
+        "category": "Salads",
+        "price": {
+          "$numberDecimal": "2400.00"
+        },
+        "isAvailable": true
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-01-21T09:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6769a1b2c3d4e5f6a7b80008"
+    },
+    "schemaVersion": 1,
+    "name": "Tbilisi Khinkali Yard",
+    "cuisine": [
+      "Georgian",
+      "Grill"
+    ],
+    "city": "Astana",
+    "address": "Uly Dala Ave 72, Astana",
+    "phone": "+77015550777",
+    "isOpen": true,
+    "deliveryFee": {
+      "$numberDecimal": "800.00"
+    },
+    "ratingSum": 57,
+    "ratingCount": 13,
+    "ratingAvg": 4.38,
+    "totalOrders": 18,
+    "menuItems": [
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81079"
+        },
+        "name": "Beshbarmak Classic",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "4300.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8107a"
+        },
+        "name": "Baursak Portion (8 pcs)",
+        "category": "Sides",
+        "price": {
+          "$numberDecimal": "950.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8107b"
+        },
+        "name": "Tashkent Tea Pot",
+        "category": "Drinks",
+        "price": {
+          "$numberDecimal": "1300.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8107c"
+        },
+        "name": "Kuyrdak Lamb",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3600.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8107d"
+        },
+        "name": "Manty Beef (5 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8107e"
+        },
+        "name": "Sorpa Lamb Broth",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "1500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8107f"
+        },
+        "name": "Lamb Shashlik Skewer",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2700.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81080"
+        },
+        "name": "Beef Lula Kebab",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81081"
+        },
+        "name": "Plov Tashkent Style",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3000.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81082"
+        },
+        "name": "Lagman Hand-Pulled",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2600.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81083"
+        },
+        "name": "Margherita Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3000.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81084"
+        },
+        "name": "Pepperoni Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3700.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81085"
+        },
+        "name": "Double Cheeseburger",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2950.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81086"
+        },
+        "name": "Chicken Shawarma",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "1450.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81087"
+        },
+        "name": "Philadelphia Roll (8 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3600.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81088"
+        },
+        "name": "Beef Ramen Bowl",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "3100.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81089"
+        },
+        "name": "Greek Salad",
+        "category": "Salads",
+        "price": {
+          "$numberDecimal": "1950.00"
+        },
+        "isAvailable": true
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-01-22T09:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6769a1b2c3d4e5f6a7b80009"
+    },
+    "schemaVersion": 1,
+    "name": "Silk Road Lagman",
+    "cuisine": [
+      "Uyghur",
+      "Asian"
+    ],
+    "city": "Astana",
+    "address": "Respublika Ave 51, Astana",
+    "phone": "+77015550888",
+    "isOpen": true,
+    "deliveryFee": {
+      "$numberDecimal": "500.00"
+    },
+    "ratingSum": 17,
+    "ratingCount": 4,
+    "ratingAvg": 4.25,
+    "totalOrders": 11,
+    "menuItems": [
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8108a"
+        },
+        "name": "Beshbarmak Classic",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "4500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8108b"
+        },
+        "name": "Baursak Portion (8 pcs)",
+        "category": "Sides",
+        "price": {
+          "$numberDecimal": "1250.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8108c"
+        },
+        "name": "Tashkent Tea Pot",
+        "category": "Drinks",
+        "price": {
+          "$numberDecimal": "1300.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8108d"
+        },
+        "name": "Kuyrdak Lamb",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3800.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8108e"
+        },
+        "name": "Manty Beef (5 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8108f"
+        },
+        "name": "Sorpa Lamb Broth",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "1800.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81090"
+        },
+        "name": "Lamb Shashlik Skewer",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2200.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81091"
+        },
+        "name": "Beef Lula Kebab",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2300.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81092"
+        },
+        "name": "Plov Tashkent Style",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81093"
+        },
+        "name": "Lagman Hand-Pulled",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3000.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81094"
+        },
+        "name": "Margherita Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81095"
+        },
+        "name": "Pepperoni Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3800.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81096"
+        },
+        "name": "Double Cheeseburger",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3050.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81097"
+        },
+        "name": "Chicken Shawarma",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "1850.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81098"
+        },
+        "name": "Philadelphia Roll (8 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81099"
+        },
+        "name": "Beef Ramen Bowl",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "3500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8109a"
+        },
+        "name": "Greek Salad",
+        "category": "Salads",
+        "price": {
+          "$numberDecimal": "2250.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8109b"
+        },
+        "name": "Caesar Salad",
+        "category": "Salads",
+        "price": {
+          "$numberDecimal": "2300.00"
+        },
+        "isAvailable": true
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-01-23T09:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6769a1b2c3d4e5f6a7b8000a"
+    },
+    "schemaVersion": 1,
+    "name": "Left Bank Bistro",
+    "cuisine": [
+      "European",
+      "Breakfast"
+    ],
+    "city": "Astana",
+    "address": "Abay Ave 100, Astana",
+    "phone": "+77015550999",
+    "isOpen": false,
+    "deliveryFee": {
+      "$numberDecimal": "850.00"
+    },
+    "ratingSum": 52,
+    "ratingCount": 12,
+    "ratingAvg": 4.33,
+    "totalOrders": 19,
+    "menuItems": [
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8109c"
+        },
+        "name": "Beshbarmak Classic",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "4200.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8109d"
+        },
+        "name": "Baursak Portion (8 pcs)",
+        "category": "Sides",
+        "price": {
+          "$numberDecimal": "1250.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8109e"
+        },
+        "name": "Tashkent Tea Pot",
+        "category": "Drinks",
+        "price": {
+          "$numberDecimal": "900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8109f"
+        },
+        "name": "Kuyrdak Lamb",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3600.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810a0"
+        },
+        "name": "Manty Beef (5 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810a1"
+        },
+        "name": "Sorpa Lamb Broth",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "1900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810a2"
+        },
+        "name": "Lamb Shashlik Skewer",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2600.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810a3"
+        },
+        "name": "Beef Lula Kebab",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2200.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810a4"
+        },
+        "name": "Plov Tashkent Style",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3000.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810a5"
+        },
+        "name": "Lagman Hand-Pulled",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810a6"
+        },
+        "name": "Margherita Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3200.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810a7"
+        },
+        "name": "Pepperoni Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3700.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810a8"
+        },
+        "name": "Double Cheeseburger",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2950.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810a9"
+        },
+        "name": "Chicken Shawarma",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "1850.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810aa"
+        },
+        "name": "Philadelphia Roll (8 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810ab"
+        },
+        "name": "Beef Ramen Bowl",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "3000.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810ac"
+        },
+        "name": "Greek Salad",
+        "category": "Salads",
+        "price": {
+          "$numberDecimal": "2250.00"
+        },
+        "isAvailable": true
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-01-24T09:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6769a1b2c3d4e5f6a7b8000b"
+    },
+    "schemaVersion": 1,
+    "name": "Khan Shatyr Wok",
+    "cuisine": [
+      "Chinese",
+      "Asian"
+    ],
+    "city": "Astana",
+    "address": "Kenesary St 101, Astana",
+    "phone": "+77015551110",
+    "isOpen": true,
+    "deliveryFee": {
+      "$numberDecimal": "550.00"
+    },
+    "ratingSum": 35,
+    "ratingCount": 9,
+    "ratingAvg": 3.89,
+    "totalOrders": 18,
+    "menuItems": [
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810ad"
+        },
+        "name": "Beshbarmak Classic",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "4500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810ae"
+        },
+        "name": "Baursak Portion (8 pcs)",
+        "category": "Sides",
+        "price": {
+          "$numberDecimal": "950.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810af"
+        },
+        "name": "Tashkent Tea Pot",
+        "category": "Drinks",
+        "price": {
+          "$numberDecimal": "1400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810b0"
+        },
+        "name": "Kuyrdak Lamb",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810b1"
+        },
+        "name": "Manty Beef (5 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2800.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810b2"
+        },
+        "name": "Sorpa Lamb Broth",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "1900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810b3"
+        },
+        "name": "Lamb Shashlik Skewer",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810b4"
+        },
+        "name": "Beef Lula Kebab",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2400.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810b5"
+        },
+        "name": "Plov Tashkent Style",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810b6"
+        },
+        "name": "Lagman Hand-Pulled",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3000.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810b7"
+        },
+        "name": "Margherita Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3000.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810b8"
+        },
+        "name": "Pepperoni Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3800.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810b9"
+        },
+        "name": "Double Cheeseburger",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2550.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810ba"
+        },
+        "name": "Chicken Shawarma",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "1450.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810bb"
+        },
+        "name": "Philadelphia Roll (8 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810bc"
+        },
+        "name": "Beef Ramen Bowl",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "3100.00"
+        },
+        "isAvailable": false
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-01-25T09:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6769a1b2c3d4e5f6a7b8000c"
+    },
+    "schemaVersion": 1,
+    "name": "Esil Coffee & Bakery",
+    "cuisine": [
+      "Bakery",
+      "Desserts"
+    ],
+    "city": "Astana",
+    "address": "Saryarka Ave 86, Astana",
+    "phone": "+77015551221",
+    "isOpen": true,
+    "deliveryFee": {
+      "$numberDecimal": "450.00"
+    },
+    "ratingSum": 30,
+    "ratingCount": 7,
+    "ratingAvg": 4.29,
+    "totalOrders": 14,
+    "menuItems": [
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810bd"
+        },
+        "name": "Beshbarmak Classic",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "4300.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810be"
+        },
+        "name": "Baursak Portion (8 pcs)",
+        "category": "Sides",
+        "price": {
+          "$numberDecimal": "1150.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810bf"
+        },
+        "name": "Tashkent Tea Pot",
+        "category": "Drinks",
+        "price": {
+          "$numberDecimal": "900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810c0"
+        },
+        "name": "Kuyrdak Lamb",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3600.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810c1"
+        },
+        "name": "Manty Beef (5 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810c2"
+        },
+        "name": "Sorpa Lamb Broth",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "1400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810c3"
+        },
+        "name": "Lamb Shashlik Skewer",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810c4"
+        },
+        "name": "Beef Lula Kebab",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2300.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810c5"
+        },
+        "name": "Plov Tashkent Style",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2700.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810c6"
+        },
+        "name": "Lagman Hand-Pulled",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2600.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810c7"
+        },
+        "name": "Margherita Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810c8"
+        },
+        "name": "Pepperoni Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "4000.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810c9"
+        },
+        "name": "Double Cheeseburger",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3050.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810ca"
+        },
+        "name": "Chicken Shawarma",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "1750.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810cb"
+        },
+        "name": "Philadelphia Roll (8 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3700.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810cc"
+        },
+        "name": "Beef Ramen Bowl",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "3200.00"
+        },
+        "isAvailable": true
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-01-26T09:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6769a1b2c3d4e5f6a7b8000d"
+    },
+    "schemaVersion": 1,
+    "name": "Baiterek Doner Club",
+    "cuisine": [
+      "Turkish",
+      "Fast Food"
+    ],
+    "city": "Astana",
+    "address": "Mangilik El Ave 16, Astana",
+    "phone": "+77015551332",
+    "isOpen": true,
+    "deliveryFee": {
+      "$numberDecimal": "400.00"
+    },
+    "ratingSum": 42,
+    "ratingCount": 10,
+    "ratingAvg": 4.2,
+    "totalOrders": 13,
+    "menuItems": [
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810cd"
+        },
+        "name": "Beshbarmak Classic",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "4400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810ce"
+        },
+        "name": "Baursak Portion (8 pcs)",
+        "category": "Sides",
+        "price": {
+          "$numberDecimal": "1250.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810cf"
+        },
+        "name": "Tashkent Tea Pot",
+        "category": "Drinks",
+        "price": {
+          "$numberDecimal": "1300.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810d0"
+        },
+        "name": "Kuyrdak Lamb",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3600.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810d1"
+        },
+        "name": "Manty Beef (5 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2700.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810d2"
+        },
+        "name": "Sorpa Lamb Broth",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "1400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810d3"
+        },
+        "name": "Lamb Shashlik Skewer",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810d4"
+        },
+        "name": "Beef Lula Kebab",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2000.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810d5"
+        },
+        "name": "Plov Tashkent Style",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3000.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810d6"
+        },
+        "name": "Lagman Hand-Pulled",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2700.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810d7"
+        },
+        "name": "Margherita Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810d8"
+        },
+        "name": "Pepperoni Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810d9"
+        },
+        "name": "Double Cheeseburger",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2650.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810da"
+        },
+        "name": "Chicken Shawarma",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "1650.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810db"
+        },
+        "name": "Philadelphia Roll (8 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3200.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810dc"
+        },
+        "name": "Beef Ramen Bowl",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "3300.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810dd"
+        },
+        "name": "Greek Salad",
+        "category": "Salads",
+        "price": {
+          "$numberDecimal": "2250.00"
+        },
+        "isAvailable": true
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-01-27T09:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6769a1b2c3d4e5f6a7b8000e"
+    },
+    "schemaVersion": 1,
+    "name": "Alatau Shashlik Grill",
+    "cuisine": [
+      "Grill",
+      "Kazakh"
+    ],
+    "city": "Astana",
+    "address": "Kabanbay Batyr Ave 85, Astana",
+    "phone": "+77015551443",
+    "isOpen": true,
+    "deliveryFee": {
+      "$numberDecimal": "650.00"
+    },
+    "ratingSum": 21,
+    "ratingCount": 5,
+    "ratingAvg": 4.2,
+    "totalOrders": 14,
+    "menuItems": [
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810de"
+        },
+        "name": "Beshbarmak Classic",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "4500.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810df"
+        },
+        "name": "Baursak Portion (8 pcs)",
+        "category": "Sides",
+        "price": {
+          "$numberDecimal": "950.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810e0"
+        },
+        "name": "Tashkent Tea Pot",
+        "category": "Drinks",
+        "price": {
+          "$numberDecimal": "900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810e1"
+        },
+        "name": "Kuyrdak Lamb",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810e2"
+        },
+        "name": "Manty Beef (5 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2800.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810e3"
+        },
+        "name": "Sorpa Lamb Broth",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "1500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810e4"
+        },
+        "name": "Lamb Shashlik Skewer",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2700.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810e5"
+        },
+        "name": "Beef Lula Kebab",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2200.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810e6"
+        },
+        "name": "Plov Tashkent Style",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2600.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810e7"
+        },
+        "name": "Lagman Hand-Pulled",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810e8"
+        },
+        "name": "Margherita Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3300.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810e9"
+        },
+        "name": "Pepperoni Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810ea"
+        },
+        "name": "Double Cheeseburger",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2650.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810eb"
+        },
+        "name": "Chicken Shawarma",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "1550.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810ec"
+        },
+        "name": "Philadelphia Roll (8 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3200.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810ed"
+        },
+        "name": "Beef Ramen Bowl",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "3500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810ee"
+        },
+        "name": "Greek Salad",
+        "category": "Salads",
+        "price": {
+          "$numberDecimal": "1850.00"
+        },
+        "isAvailable": true
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-01-28T09:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6769a1b2c3d4e5f6a7b8000f"
+    },
+    "schemaVersion": 1,
+    "name": "Napoli Stone Oven",
+    "cuisine": [
+      "Pizza",
+      "Italian"
+    ],
+    "city": "Astana",
+    "address": "Turan Ave 60, Astana",
+    "phone": "+77015551554",
+    "isOpen": true,
+    "deliveryFee": {
+      "$numberDecimal": "750.00"
+    },
+    "ratingSum": 22,
+    "ratingCount": 5,
+    "ratingAvg": 4.4,
+    "totalOrders": 11,
+    "menuItems": [
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810ef"
+        },
+        "name": "Beshbarmak Classic",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "4200.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810f0"
+        },
+        "name": "Baursak Portion (8 pcs)",
+        "category": "Sides",
+        "price": {
+          "$numberDecimal": "850.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810f1"
+        },
+        "name": "Tashkent Tea Pot",
+        "category": "Drinks",
+        "price": {
+          "$numberDecimal": "1300.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810f2"
+        },
+        "name": "Kuyrdak Lamb",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810f3"
+        },
+        "name": "Manty Beef (5 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2800.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810f4"
+        },
+        "name": "Sorpa Lamb Broth",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "1500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810f5"
+        },
+        "name": "Lamb Shashlik Skewer",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2700.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810f6"
+        },
+        "name": "Beef Lula Kebab",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2100.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810f7"
+        },
+        "name": "Plov Tashkent Style",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3100.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810f8"
+        },
+        "name": "Lagman Hand-Pulled",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2600.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810f9"
+        },
+        "name": "Margherita Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3200.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810fa"
+        },
+        "name": "Pepperoni Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3800.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810fb"
+        },
+        "name": "Double Cheeseburger",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2950.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810fc"
+        },
+        "name": "Chicken Shawarma",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "1850.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810fd"
+        },
+        "name": "Philadelphia Roll (8 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3400.00"
+        },
+        "isAvailable": true
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-01-29T09:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6769a1b2c3d4e5f6a7b80010"
+    },
+    "schemaVersion": 1,
+    "name": "Seoul Street Kitchen",
+    "cuisine": [
+      "Korean",
+      "Asian"
+    ],
+    "city": "Astana",
+    "address": "Dostyk St 92, Astana",
+    "phone": "+77015551665",
+    "isOpen": true,
+    "deliveryFee": {
+      "$numberDecimal": "700.00"
+    },
+    "ratingSum": 29,
+    "ratingCount": 6,
+    "ratingAvg": 4.83,
+    "totalOrders": 10,
+    "menuItems": [
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810fe"
+        },
+        "name": "Beshbarmak Classic",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "4100.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b810ff"
+        },
+        "name": "Baursak Portion (8 pcs)",
+        "category": "Sides",
+        "price": {
+          "$numberDecimal": "1050.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81100"
+        },
+        "name": "Tashkent Tea Pot",
+        "category": "Drinks",
+        "price": {
+          "$numberDecimal": "1100.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81101"
+        },
+        "name": "Kuyrdak Lamb",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3800.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81102"
+        },
+        "name": "Manty Beef (5 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2800.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81103"
+        },
+        "name": "Sorpa Lamb Broth",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "1700.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81104"
+        },
+        "name": "Lamb Shashlik Skewer",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81105"
+        },
+        "name": "Beef Lula Kebab",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2500.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81106"
+        },
+        "name": "Plov Tashkent Style",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81107"
+        },
+        "name": "Lagman Hand-Pulled",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2800.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81108"
+        },
+        "name": "Margherita Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3200.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81109"
+        },
+        "name": "Pepperoni Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3800.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8110a"
+        },
+        "name": "Double Cheeseburger",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2550.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8110b"
+        },
+        "name": "Chicken Shawarma",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "1450.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8110c"
+        },
+        "name": "Philadelphia Roll (8 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3500.00"
+        },
+        "isAvailable": true
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-01-30T09:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6769a1b2c3d4e5f6a7b80011"
+    },
+    "schemaVersion": 1,
+    "name": "Samarkand Chaihana",
+    "cuisine": [
+      "Uzbek",
+      "Soups"
+    ],
+    "city": "Astana",
+    "address": "Syganak St 75, Astana",
+    "phone": "+77015551776",
+    "isOpen": true,
+    "deliveryFee": {
+      "$numberDecimal": "500.00"
+    },
+    "ratingSum": 32,
+    "ratingCount": 7,
+    "ratingAvg": 4.57,
+    "totalOrders": 14,
+    "menuItems": [
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8110d"
+        },
+        "name": "Beshbarmak Classic",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "4100.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8110e"
+        },
+        "name": "Baursak Portion (8 pcs)",
+        "category": "Sides",
+        "price": {
+          "$numberDecimal": "850.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8110f"
+        },
+        "name": "Tashkent Tea Pot",
+        "category": "Drinks",
+        "price": {
+          "$numberDecimal": "1200.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81110"
+        },
+        "name": "Kuyrdak Lamb",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81111"
+        },
+        "name": "Manty Beef (5 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81112"
+        },
+        "name": "Sorpa Lamb Broth",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "1900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81113"
+        },
+        "name": "Lamb Shashlik Skewer",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2600.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81114"
+        },
+        "name": "Beef Lula Kebab",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81115"
+        },
+        "name": "Plov Tashkent Style",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81116"
+        },
+        "name": "Lagman Hand-Pulled",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2800.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81117"
+        },
+        "name": "Margherita Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3100.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81118"
+        },
+        "name": "Pepperoni Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3800.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81119"
+        },
+        "name": "Double Cheeseburger",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2650.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8111a"
+        },
+        "name": "Chicken Shawarma",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "1850.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8111b"
+        },
+        "name": "Philadelphia Roll (8 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3600.00"
+        },
+        "isAvailable": true
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-01-31T09:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6769a1b2c3d4e5f6a7b80012"
+    },
+    "schemaVersion": 1,
+    "name": "Green Bowl Healthy",
+    "cuisine": [
+      "Healthy",
+      "Salads"
+    ],
+    "city": "Astana",
+    "address": "Kunayev St 47, Astana",
+    "phone": "+77015551887",
+    "isOpen": true,
+    "deliveryFee": {
+      "$numberDecimal": "650.00"
+    },
+    "ratingSum": 12,
+    "ratingCount": 3,
+    "ratingAvg": 4,
+    "totalOrders": 4,
+    "menuItems": [
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8111c"
+        },
+        "name": "Beshbarmak Classic",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "4300.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8111d"
+        },
+        "name": "Baursak Portion (8 pcs)",
+        "category": "Sides",
+        "price": {
+          "$numberDecimal": "950.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8111e"
+        },
+        "name": "Tashkent Tea Pot",
+        "category": "Drinks",
+        "price": {
+          "$numberDecimal": "1300.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8111f"
+        },
+        "name": "Kuyrdak Lamb",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81120"
+        },
+        "name": "Manty Beef (5 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81121"
+        },
+        "name": "Sorpa Lamb Broth",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "1600.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81122"
+        },
+        "name": "Lamb Shashlik Skewer",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81123"
+        },
+        "name": "Beef Lula Kebab",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81124"
+        },
+        "name": "Plov Tashkent Style",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2800.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81125"
+        },
+        "name": "Lagman Hand-Pulled",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2600.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81126"
+        },
+        "name": "Margherita Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3200.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81127"
+        },
+        "name": "Pepperoni Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3700.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81128"
+        },
+        "name": "Double Cheeseburger",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2850.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81129"
+        },
+        "name": "Chicken Shawarma",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "1550.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8112a"
+        },
+        "name": "Philadelphia Roll (8 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3200.00"
+        },
+        "isAvailable": true
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-02-01T09:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6769a1b2c3d4e5f6a7b80013"
+    },
+    "schemaVersion": 1,
+    "name": "Besh & Baursak Express",
+    "cuisine": [
+      "Kazakh",
+      "Home Food"
+    ],
+    "city": "Astana",
+    "address": "Saraishyk St 55, Astana",
+    "phone": "+77015551998",
+    "isOpen": true,
+    "deliveryFee": {
+      "$numberDecimal": "500.00"
+    },
+    "ratingSum": 64,
+    "ratingCount": 15,
+    "ratingAvg": 4.27,
+    "totalOrders": 22,
+    "menuItems": [
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8112b"
+        },
+        "name": "Beshbarmak Classic",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "4000.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8112c"
+        },
+        "name": "Baursak Portion (8 pcs)",
+        "category": "Sides",
+        "price": {
+          "$numberDecimal": "1250.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8112d"
+        },
+        "name": "Tashkent Tea Pot",
+        "category": "Drinks",
+        "price": {
+          "$numberDecimal": "1400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8112e"
+        },
+        "name": "Kuyrdak Lamb",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8112f"
+        },
+        "name": "Manty Beef (5 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2700.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81130"
+        },
+        "name": "Sorpa Lamb Broth",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "1600.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81131"
+        },
+        "name": "Lamb Shashlik Skewer",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2600.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81132"
+        },
+        "name": "Beef Lula Kebab",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81133"
+        },
+        "name": "Plov Tashkent Style",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2700.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81134"
+        },
+        "name": "Lagman Hand-Pulled",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2700.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81135"
+        },
+        "name": "Margherita Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3100.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81136"
+        },
+        "name": "Pepperoni Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81137"
+        },
+        "name": "Double Cheeseburger",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2550.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81138"
+        },
+        "name": "Chicken Shawarma",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "1950.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81139"
+        },
+        "name": "Philadelphia Roll (8 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8113a"
+        },
+        "name": "Beef Ramen Bowl",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "3000.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8113b"
+        },
+        "name": "Greek Salad",
+        "category": "Salads",
+        "price": {
+          "$numberDecimal": "1950.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8113c"
+        },
+        "name": "Caesar Salad",
+        "category": "Salads",
+        "price": {
+          "$numberDecimal": "2500.00"
+        },
+        "isAvailable": true
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-02-02T09:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6769a1b2c3d4e5f6a7b80014"
+    },
+    "schemaVersion": 1,
+    "name": "Uly Dala Steakhouse",
+    "cuisine": [
+      "Grill",
+      "European"
+    ],
+    "city": "Astana",
+    "address": "Uly Dala Ave 42, Astana",
+    "phone": "+77015552109",
+    "isOpen": true,
+    "deliveryFee": {
+      "$numberDecimal": "1100.00"
+    },
+    "ratingSum": 19,
+    "ratingCount": 4,
+    "ratingAvg": 4.75,
+    "totalOrders": 5,
+    "menuItems": [
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8113d"
+        },
+        "name": "Beshbarmak Classic",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "4400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8113e"
+        },
+        "name": "Baursak Portion (8 pcs)",
+        "category": "Sides",
+        "price": {
+          "$numberDecimal": "1250.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8113f"
+        },
+        "name": "Tashkent Tea Pot",
+        "category": "Drinks",
+        "price": {
+          "$numberDecimal": "900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81140"
+        },
+        "name": "Kuyrdak Lamb",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81141"
+        },
+        "name": "Manty Beef (5 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81142"
+        },
+        "name": "Sorpa Lamb Broth",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "1900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81143"
+        },
+        "name": "Lamb Shashlik Skewer",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81144"
+        },
+        "name": "Beef Lula Kebab",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81145"
+        },
+        "name": "Plov Tashkent Style",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81146"
+        },
+        "name": "Lagman Hand-Pulled",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2700.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81147"
+        },
+        "name": "Margherita Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3100.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81148"
+        },
+        "name": "Pepperoni Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "4000.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81149"
+        },
+        "name": "Double Cheeseburger",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2650.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8114a"
+        },
+        "name": "Chicken Shawarma",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "1950.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8114b"
+        },
+        "name": "Philadelphia Roll (8 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8114c"
+        },
+        "name": "Beef Ramen Bowl",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "3000.00"
+        },
+        "isAvailable": true
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-02-03T09:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6769a1b2c3d4e5f6a7b80015"
+    },
+    "schemaVersion": 1,
+    "name": "Peking Dumpling Room",
+    "cuisine": [
+      "Chinese",
+      "Asian"
+    ],
+    "city": "Astana",
+    "address": "Respublika Ave 84, Astana",
+    "phone": "+77015552220",
+    "isOpen": true,
+    "deliveryFee": {
+      "$numberDecimal": "600.00"
+    },
+    "ratingSum": 16,
+    "ratingCount": 4,
+    "ratingAvg": 4,
+    "totalOrders": 7,
+    "menuItems": [
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8114d"
+        },
+        "name": "Beshbarmak Classic",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "4100.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8114e"
+        },
+        "name": "Baursak Portion (8 pcs)",
+        "category": "Sides",
+        "price": {
+          "$numberDecimal": "1150.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8114f"
+        },
+        "name": "Tashkent Tea Pot",
+        "category": "Drinks",
+        "price": {
+          "$numberDecimal": "1100.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81150"
+        },
+        "name": "Kuyrdak Lamb",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3700.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81151"
+        },
+        "name": "Manty Beef (5 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2600.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81152"
+        },
+        "name": "Sorpa Lamb Broth",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "1400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81153"
+        },
+        "name": "Lamb Shashlik Skewer",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2300.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81154"
+        },
+        "name": "Beef Lula Kebab",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2100.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81155"
+        },
+        "name": "Plov Tashkent Style",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3100.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81156"
+        },
+        "name": "Lagman Hand-Pulled",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2600.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81157"
+        },
+        "name": "Margherita Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3300.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81158"
+        },
+        "name": "Pepperoni Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3800.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81159"
+        },
+        "name": "Double Cheeseburger",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2850.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8115a"
+        },
+        "name": "Chicken Shawarma",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "1450.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8115b"
+        },
+        "name": "Philadelphia Roll (8 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3500.00"
+        },
+        "isAvailable": true
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-02-04T09:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6769a1b2c3d4e5f6a7b80016"
+    },
+    "schemaVersion": 1,
+    "name": "Bosphorus Kebab House",
+    "cuisine": [
+      "Turkish",
+      "Grill"
+    ],
+    "city": "Astana",
+    "address": "Abay Ave 54, Astana",
+    "phone": "+77015552331",
+    "isOpen": true,
+    "deliveryFee": {
+      "$numberDecimal": "550.00"
+    },
+    "ratingSum": 48,
+    "ratingCount": 11,
+    "ratingAvg": 4.36,
+    "totalOrders": 14,
+    "menuItems": [
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8115c"
+        },
+        "name": "Beshbarmak Classic",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "4500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8115d"
+        },
+        "name": "Baursak Portion (8 pcs)",
+        "category": "Sides",
+        "price": {
+          "$numberDecimal": "1150.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8115e"
+        },
+        "name": "Tashkent Tea Pot",
+        "category": "Drinks",
+        "price": {
+          "$numberDecimal": "1000.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8115f"
+        },
+        "name": "Kuyrdak Lamb",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81160"
+        },
+        "name": "Manty Beef (5 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2700.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81161"
+        },
+        "name": "Sorpa Lamb Broth",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "1900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81162"
+        },
+        "name": "Lamb Shashlik Skewer",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2600.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81163"
+        },
+        "name": "Beef Lula Kebab",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81164"
+        },
+        "name": "Plov Tashkent Style",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81165"
+        },
+        "name": "Lagman Hand-Pulled",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81166"
+        },
+        "name": "Margherita Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81167"
+        },
+        "name": "Pepperoni Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3700.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81168"
+        },
+        "name": "Double Cheeseburger",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3050.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81169"
+        },
+        "name": "Chicken Shawarma",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "1850.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8116a"
+        },
+        "name": "Philadelphia Roll (8 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3300.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8116b"
+        },
+        "name": "Beef Ramen Bowl",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "3300.00"
+        },
+        "isAvailable": true
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-02-05T09:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6769a1b2c3d4e5f6a7b80017"
+    },
+    "schemaVersion": 1,
+    "name": "Milano Pasta Bar",
+    "cuisine": [
+      "Italian",
+      "Pasta"
+    ],
+    "city": "Astana",
+    "address": "Kenesary St 17, Astana",
+    "phone": "+77015552442",
+    "isOpen": true,
+    "deliveryFee": {
+      "$numberDecimal": "800.00"
+    },
+    "ratingSum": 27,
+    "ratingCount": 6,
+    "ratingAvg": 4.5,
+    "totalOrders": 12,
+    "menuItems": [
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8116c"
+        },
+        "name": "Beshbarmak Classic",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "4500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8116d"
+        },
+        "name": "Baursak Portion (8 pcs)",
+        "category": "Sides",
+        "price": {
+          "$numberDecimal": "1250.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8116e"
+        },
+        "name": "Tashkent Tea Pot",
+        "category": "Drinks",
+        "price": {
+          "$numberDecimal": "1400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8116f"
+        },
+        "name": "Kuyrdak Lamb",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81170"
+        },
+        "name": "Manty Beef (5 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81171"
+        },
+        "name": "Sorpa Lamb Broth",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "1700.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81172"
+        },
+        "name": "Lamb Shashlik Skewer",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2700.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81173"
+        },
+        "name": "Beef Lula Kebab",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81174"
+        },
+        "name": "Plov Tashkent Style",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2600.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81175"
+        },
+        "name": "Lagman Hand-Pulled",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2500.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81176"
+        },
+        "name": "Margherita Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3300.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81177"
+        },
+        "name": "Pepperoni Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "4100.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81178"
+        },
+        "name": "Double Cheeseburger",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2950.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81179"
+        },
+        "name": "Chicken Shawarma",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "1550.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8117a"
+        },
+        "name": "Philadelphia Roll (8 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3200.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8117b"
+        },
+        "name": "Beef Ramen Bowl",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "3500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8117c"
+        },
+        "name": "Greek Salad",
+        "category": "Salads",
+        "price": {
+          "$numberDecimal": "1750.00"
+        },
+        "isAvailable": true
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-02-06T09:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6769a1b2c3d4e5f6a7b80018"
+    },
+    "schemaVersion": 1,
+    "name": "Tokyo Maki Studio",
+    "cuisine": [
+      "Japanese",
+      "Sushi"
+    ],
+    "city": "Astana",
+    "address": "Saryarka Ave 101, Astana",
+    "phone": "+77015552553",
+    "isOpen": true,
+    "deliveryFee": {
+      "$numberDecimal": "700.00"
+    },
+    "ratingSum": 26,
+    "ratingCount": 6,
+    "ratingAvg": 4.33,
+    "totalOrders": 10,
+    "menuItems": [
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8117d"
+        },
+        "name": "Beshbarmak Classic",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "4100.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8117e"
+        },
+        "name": "Baursak Portion (8 pcs)",
+        "category": "Sides",
+        "price": {
+          "$numberDecimal": "950.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8117f"
+        },
+        "name": "Tashkent Tea Pot",
+        "category": "Drinks",
+        "price": {
+          "$numberDecimal": "1100.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81180"
+        },
+        "name": "Kuyrdak Lamb",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3600.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81181"
+        },
+        "name": "Manty Beef (5 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81182"
+        },
+        "name": "Sorpa Lamb Broth",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "1700.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81183"
+        },
+        "name": "Lamb Shashlik Skewer",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2200.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81184"
+        },
+        "name": "Beef Lula Kebab",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81185"
+        },
+        "name": "Plov Tashkent Style",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3000.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81186"
+        },
+        "name": "Lagman Hand-Pulled",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2800.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81187"
+        },
+        "name": "Margherita Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3000.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81188"
+        },
+        "name": "Pepperoni Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3800.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81189"
+        },
+        "name": "Double Cheeseburger",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2950.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8118a"
+        },
+        "name": "Chicken Shawarma",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "1550.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8118b"
+        },
+        "name": "Philadelphia Roll (8 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8118c"
+        },
+        "name": "Beef Ramen Bowl",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "3400.00"
+        },
+        "isAvailable": true
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-02-07T09:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6769a1b2c3d4e5f6a7b80019"
+    },
+    "schemaVersion": 1,
+    "name": "Astana Shawarma Hub",
+    "cuisine": [
+      "Fast Food",
+      "Turkish"
+    ],
+    "city": "Astana",
+    "address": "Mangilik El Ave 36, Astana",
+    "phone": "+77015552664",
+    "isOpen": false,
+    "deliveryFee": {
+      "$numberDecimal": "400.00"
+    },
+    "ratingSum": 18,
+    "ratingCount": 4,
+    "ratingAvg": 4.5,
+    "totalOrders": 9,
+    "menuItems": [
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8118d"
+        },
+        "name": "Beshbarmak Classic",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "4300.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8118e"
+        },
+        "name": "Baursak Portion (8 pcs)",
+        "category": "Sides",
+        "price": {
+          "$numberDecimal": "1050.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8118f"
+        },
+        "name": "Tashkent Tea Pot",
+        "category": "Drinks",
+        "price": {
+          "$numberDecimal": "1100.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81190"
+        },
+        "name": "Kuyrdak Lamb",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81191"
+        },
+        "name": "Manty Beef (5 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81192"
+        },
+        "name": "Sorpa Lamb Broth",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "1900.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81193"
+        },
+        "name": "Lamb Shashlik Skewer",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81194"
+        },
+        "name": "Beef Lula Kebab",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2000.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81195"
+        },
+        "name": "Plov Tashkent Style",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2800.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81196"
+        },
+        "name": "Lagman Hand-Pulled",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2700.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81197"
+        },
+        "name": "Margherita Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3500.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81198"
+        },
+        "name": "Pepperoni Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3600.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81199"
+        },
+        "name": "Double Cheeseburger",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3050.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8119a"
+        },
+        "name": "Chicken Shawarma",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "1950.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8119b"
+        },
+        "name": "Philadelphia Roll (8 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3700.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8119c"
+        },
+        "name": "Beef Ramen Bowl",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "3000.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8119d"
+        },
+        "name": "Greek Salad",
+        "category": "Salads",
+        "price": {
+          "$numberDecimal": "1750.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8119e"
+        },
+        "name": "Caesar Salad",
+        "category": "Salads",
+        "price": {
+          "$numberDecimal": "2500.00"
+        },
+        "isAvailable": true
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-02-08T09:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6769a1b2c3d4e5f6a7b8001a"
+    },
+    "schemaVersion": 1,
+    "name": "Sulu Sweets",
+    "cuisine": [
+      "Desserts",
+      "Bakery"
+    ],
+    "city": "Astana",
+    "address": "Kabanbay Batyr Ave 100, Astana",
+    "phone": "+77015552775",
+    "isOpen": true,
+    "deliveryFee": {
+      "$numberDecimal": "550.00"
+    },
+    "ratingSum": 13,
+    "ratingCount": 3,
+    "ratingAvg": 4.33,
+    "totalOrders": 9,
+    "menuItems": [
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8119f"
+        },
+        "name": "Beshbarmak Classic",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "4400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811a0"
+        },
+        "name": "Baursak Portion (8 pcs)",
+        "category": "Sides",
+        "price": {
+          "$numberDecimal": "1250.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811a1"
+        },
+        "name": "Tashkent Tea Pot",
+        "category": "Drinks",
+        "price": {
+          "$numberDecimal": "1400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811a2"
+        },
+        "name": "Kuyrdak Lamb",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811a3"
+        },
+        "name": "Manty Beef (5 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811a4"
+        },
+        "name": "Sorpa Lamb Broth",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "1400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811a5"
+        },
+        "name": "Lamb Shashlik Skewer",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2200.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811a6"
+        },
+        "name": "Beef Lula Kebab",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811a7"
+        },
+        "name": "Plov Tashkent Style",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3100.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811a8"
+        },
+        "name": "Lagman Hand-Pulled",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3000.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811a9"
+        },
+        "name": "Margherita Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3300.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811aa"
+        },
+        "name": "Pepperoni Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "4100.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811ab"
+        },
+        "name": "Double Cheeseburger",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2750.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811ac"
+        },
+        "name": "Chicken Shawarma",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "1850.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811ad"
+        },
+        "name": "Philadelphia Roll (8 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3200.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811ae"
+        },
+        "name": "Beef Ramen Bowl",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "3200.00"
+        },
+        "isAvailable": true
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-02-09T09:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6769a1b2c3d4e5f6a7b8001b"
+    },
+    "schemaVersion": 1,
+    "name": "Kabanbay Craft Burgers",
+    "cuisine": [
+      "Burgers",
+      "Fast Food"
+    ],
+    "city": "Astana",
+    "address": "Turan Ave 18, Astana",
+    "phone": "+77015552886",
+    "isOpen": true,
+    "deliveryFee": {
+      "$numberDecimal": "650.00"
+    },
+    "ratingSum": 27,
+    "ratingCount": 6,
+    "ratingAvg": 4.5,
+    "totalOrders": 9,
+    "menuItems": [
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811af"
+        },
+        "name": "Beshbarmak Classic",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "4000.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811b0"
+        },
+        "name": "Baursak Portion (8 pcs)",
+        "category": "Sides",
+        "price": {
+          "$numberDecimal": "1150.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811b1"
+        },
+        "name": "Tashkent Tea Pot",
+        "category": "Drinks",
+        "price": {
+          "$numberDecimal": "1200.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811b2"
+        },
+        "name": "Kuyrdak Lamb",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3700.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811b3"
+        },
+        "name": "Manty Beef (5 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811b4"
+        },
+        "name": "Sorpa Lamb Broth",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "1600.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811b5"
+        },
+        "name": "Lamb Shashlik Skewer",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2700.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811b6"
+        },
+        "name": "Beef Lula Kebab",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2200.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811b7"
+        },
+        "name": "Plov Tashkent Style",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2800.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811b8"
+        },
+        "name": "Lagman Hand-Pulled",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2700.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811b9"
+        },
+        "name": "Margherita Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811ba"
+        },
+        "name": "Pepperoni Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3700.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811bb"
+        },
+        "name": "Double Cheeseburger",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3050.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811bc"
+        },
+        "name": "Chicken Shawarma",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "1550.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811bd"
+        },
+        "name": "Philadelphia Roll (8 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811be"
+        },
+        "name": "Beef Ramen Bowl",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "3400.00"
+        },
+        "isAvailable": true
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-02-10T09:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6769a1b2c3d4e5f6a7b8001c"
+    },
+    "schemaVersion": 1,
+    "name": "Caucasus Mangal",
+    "cuisine": [
+      "Georgian",
+      "Grill"
+    ],
+    "city": "Astana",
+    "address": "Dostyk St 102, Astana",
+    "phone": "+77015552997",
+    "isOpen": true,
+    "deliveryFee": {
+      "$numberDecimal": "750.00"
+    },
+    "ratingSum": 18,
+    "ratingCount": 4,
+    "ratingAvg": 4.5,
+    "totalOrders": 7,
+    "menuItems": [
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811bf"
+        },
+        "name": "Beshbarmak Classic",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "4400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811c0"
+        },
+        "name": "Baursak Portion (8 pcs)",
+        "category": "Sides",
+        "price": {
+          "$numberDecimal": "1050.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811c1"
+        },
+        "name": "Tashkent Tea Pot",
+        "category": "Drinks",
+        "price": {
+          "$numberDecimal": "1300.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811c2"
+        },
+        "name": "Kuyrdak Lamb",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3700.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811c3"
+        },
+        "name": "Manty Beef (5 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811c4"
+        },
+        "name": "Sorpa Lamb Broth",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "1800.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811c5"
+        },
+        "name": "Lamb Shashlik Skewer",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811c6"
+        },
+        "name": "Beef Lula Kebab",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811c7"
+        },
+        "name": "Plov Tashkent Style",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3000.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811c8"
+        },
+        "name": "Lagman Hand-Pulled",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811c9"
+        },
+        "name": "Margherita Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811ca"
+        },
+        "name": "Pepperoni Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3700.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811cb"
+        },
+        "name": "Double Cheeseburger",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2550.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811cc"
+        },
+        "name": "Chicken Shawarma",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "1850.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811cd"
+        },
+        "name": "Philadelphia Roll (8 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3500.00"
+        },
+        "isAvailable": true
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-02-11T09:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6769a1b2c3d4e5f6a7b8001d"
+    },
+    "schemaVersion": 1,
+    "name": "Qymyz & Qazy Corner",
+    "cuisine": [
+      "Kazakh"
+    ],
+    "city": "Astana",
+    "address": "Syganak St 46, Astana",
+    "phone": "+77015553108",
+    "isOpen": true,
+    "deliveryFee": {
+      "$numberDecimal": "600.00"
+    },
+    "ratingSum": 10,
+    "ratingCount": 2,
+    "ratingAvg": 5,
+    "totalOrders": 5,
+    "menuItems": [
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811ce"
+        },
+        "name": "Beshbarmak Classic",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "4300.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811cf"
+        },
+        "name": "Baursak Portion (8 pcs)",
+        "category": "Sides",
+        "price": {
+          "$numberDecimal": "750.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811d0"
+        },
+        "name": "Tashkent Tea Pot",
+        "category": "Drinks",
+        "price": {
+          "$numberDecimal": "900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811d1"
+        },
+        "name": "Kuyrdak Lamb",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3800.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811d2"
+        },
+        "name": "Manty Beef (5 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2600.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811d3"
+        },
+        "name": "Sorpa Lamb Broth",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "1500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811d4"
+        },
+        "name": "Lamb Shashlik Skewer",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2700.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811d5"
+        },
+        "name": "Beef Lula Kebab",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2100.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811d6"
+        },
+        "name": "Plov Tashkent Style",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2600.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811d7"
+        },
+        "name": "Lagman Hand-Pulled",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811d8"
+        },
+        "name": "Margherita Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811d9"
+        },
+        "name": "Pepperoni Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3600.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811da"
+        },
+        "name": "Double Cheeseburger",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2950.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811db"
+        },
+        "name": "Chicken Shawarma",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "1650.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811dc"
+        },
+        "name": "Philadelphia Roll (8 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811dd"
+        },
+        "name": "Beef Ramen Bowl",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "3500.00"
+        },
+        "isAvailable": true
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-02-12T09:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6769a1b2c3d4e5f6a7b8001e"
+    },
+    "schemaVersion": 1,
+    "name": "Tashkent Samsa Oven",
+    "cuisine": [
+      "Uzbek",
+      "Bakery"
+    ],
+    "city": "Astana",
+    "address": "Kunayev St 72, Astana",
+    "phone": "+77015553219",
+    "isOpen": true,
+    "deliveryFee": {
+      "$numberDecimal": "450.00"
+    },
+    "ratingSum": 42,
+    "ratingCount": 9,
+    "ratingAvg": 4.67,
+    "totalOrders": 16,
+    "menuItems": [
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811de"
+        },
+        "name": "Beshbarmak Classic",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "4300.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811df"
+        },
+        "name": "Baursak Portion (8 pcs)",
+        "category": "Sides",
+        "price": {
+          "$numberDecimal": "1250.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811e0"
+        },
+        "name": "Tashkent Tea Pot",
+        "category": "Drinks",
+        "price": {
+          "$numberDecimal": "900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811e1"
+        },
+        "name": "Kuyrdak Lamb",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811e2"
+        },
+        "name": "Manty Beef (5 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811e3"
+        },
+        "name": "Sorpa Lamb Broth",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "1400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811e4"
+        },
+        "name": "Lamb Shashlik Skewer",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2200.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811e5"
+        },
+        "name": "Beef Lula Kebab",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2000.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811e6"
+        },
+        "name": "Plov Tashkent Style",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811e7"
+        },
+        "name": "Lagman Hand-Pulled",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811e8"
+        },
+        "name": "Margherita Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3200.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811e9"
+        },
+        "name": "Pepperoni Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "4000.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811ea"
+        },
+        "name": "Double Cheeseburger",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2550.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811eb"
+        },
+        "name": "Chicken Shawarma",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "1750.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811ec"
+        },
+        "name": "Philadelphia Roll (8 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3700.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811ed"
+        },
+        "name": "Beef Ramen Bowl",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "3100.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811ee"
+        },
+        "name": "Greek Salad",
+        "category": "Salads",
+        "price": {
+          "$numberDecimal": "1750.00"
+        },
+        "isAvailable": true
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-02-13T09:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6769a1b2c3d4e5f6a7b8001f"
+    },
+    "schemaVersion": 1,
+    "name": "Bombay Spice Kitchen",
+    "cuisine": [
+      "Indian",
+      "Asian"
+    ],
+    "city": "Astana",
+    "address": "Saraishyk St 72, Astana",
+    "phone": "+77015553330",
+    "isOpen": true,
+    "deliveryFee": {
+      "$numberDecimal": "900.00"
+    },
+    "ratingSum": 14,
+    "ratingCount": 3,
+    "ratingAvg": 4.67,
+    "totalOrders": 6,
+    "menuItems": [
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811ef"
+        },
+        "name": "Beshbarmak Classic",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "4000.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811f0"
+        },
+        "name": "Baursak Portion (8 pcs)",
+        "category": "Sides",
+        "price": {
+          "$numberDecimal": "950.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811f1"
+        },
+        "name": "Tashkent Tea Pot",
+        "category": "Drinks",
+        "price": {
+          "$numberDecimal": "1400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811f2"
+        },
+        "name": "Kuyrdak Lamb",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3700.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811f3"
+        },
+        "name": "Manty Beef (5 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2700.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811f4"
+        },
+        "name": "Sorpa Lamb Broth",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "1700.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811f5"
+        },
+        "name": "Lamb Shashlik Skewer",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2500.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811f6"
+        },
+        "name": "Beef Lula Kebab",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2000.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811f7"
+        },
+        "name": "Plov Tashkent Style",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2600.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811f8"
+        },
+        "name": "Lagman Hand-Pulled",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2600.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811f9"
+        },
+        "name": "Margherita Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3100.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811fa"
+        },
+        "name": "Pepperoni Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "4000.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811fb"
+        },
+        "name": "Double Cheeseburger",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2750.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811fc"
+        },
+        "name": "Chicken Shawarma",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "1850.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811fd"
+        },
+        "name": "Philadelphia Roll (8 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3300.00"
+        },
+        "isAvailable": true
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-02-14T09:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6769a1b2c3d4e5f6a7b80020"
+    },
+    "schemaVersion": 1,
+    "name": "Oaxaca Taco Bar",
+    "cuisine": [
+      "Mexican",
+      "Fast Food"
+    ],
+    "city": "Astana",
+    "address": "Uly Dala Ave 62, Astana",
+    "phone": "+77015553441",
+    "isOpen": true,
+    "deliveryFee": {
+      "$numberDecimal": "700.00"
+    },
+    "ratingSum": 26,
+    "ratingCount": 6,
+    "ratingAvg": 4.33,
+    "totalOrders": 10,
+    "menuItems": [
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811fe"
+        },
+        "name": "Beshbarmak Classic",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "4500.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b811ff"
+        },
+        "name": "Baursak Portion (8 pcs)",
+        "category": "Sides",
+        "price": {
+          "$numberDecimal": "750.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81200"
+        },
+        "name": "Tashkent Tea Pot",
+        "category": "Drinks",
+        "price": {
+          "$numberDecimal": "1200.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81201"
+        },
+        "name": "Kuyrdak Lamb",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81202"
+        },
+        "name": "Manty Beef (5 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81203"
+        },
+        "name": "Sorpa Lamb Broth",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "1900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81204"
+        },
+        "name": "Lamb Shashlik Skewer",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2400.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81205"
+        },
+        "name": "Beef Lula Kebab",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81206"
+        },
+        "name": "Plov Tashkent Style",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3100.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81207"
+        },
+        "name": "Lagman Hand-Pulled",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3000.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81208"
+        },
+        "name": "Margherita Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3000.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81209"
+        },
+        "name": "Pepperoni Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3800.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8120a"
+        },
+        "name": "Double Cheeseburger",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2550.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8120b"
+        },
+        "name": "Chicken Shawarma",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "1650.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8120c"
+        },
+        "name": "Philadelphia Roll (8 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3300.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8120d"
+        },
+        "name": "Beef Ramen Bowl",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "3400.00"
+        },
+        "isAvailable": true
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-02-15T09:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6769a1b2c3d4e5f6a7b80021"
+    },
+    "schemaVersion": 1,
+    "name": "Dostyk Breakfast Club",
+    "cuisine": [
+      "Breakfast",
+      "European"
+    ],
+    "city": "Astana",
+    "address": "Respublika Ave 38, Astana",
+    "phone": "+77015553552",
+    "isOpen": true,
+    "deliveryFee": {
+      "$numberDecimal": "600.00"
+    },
+    "ratingSum": 15,
+    "ratingCount": 3,
+    "ratingAvg": 5,
+    "totalOrders": 7,
+    "menuItems": [
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8120e"
+        },
+        "name": "Beshbarmak Classic",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "4200.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8120f"
+        },
+        "name": "Baursak Portion (8 pcs)",
+        "category": "Sides",
+        "price": {
+          "$numberDecimal": "850.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81210"
+        },
+        "name": "Tashkent Tea Pot",
+        "category": "Drinks",
+        "price": {
+          "$numberDecimal": "1300.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81211"
+        },
+        "name": "Kuyrdak Lamb",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81212"
+        },
+        "name": "Manty Beef (5 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81213"
+        },
+        "name": "Sorpa Lamb Broth",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "1900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81214"
+        },
+        "name": "Lamb Shashlik Skewer",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81215"
+        },
+        "name": "Beef Lula Kebab",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81216"
+        },
+        "name": "Plov Tashkent Style",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81217"
+        },
+        "name": "Lagman Hand-Pulled",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81218"
+        },
+        "name": "Margherita Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81219"
+        },
+        "name": "Pepperoni Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3800.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8121a"
+        },
+        "name": "Double Cheeseburger",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3050.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8121b"
+        },
+        "name": "Chicken Shawarma",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "1850.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8121c"
+        },
+        "name": "Philadelphia Roll (8 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3200.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8121d"
+        },
+        "name": "Beef Ramen Bowl",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "3100.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8121e"
+        },
+        "name": "Greek Salad",
+        "category": "Salads",
+        "price": {
+          "$numberDecimal": "1950.00"
+        },
+        "isAvailable": true
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-02-16T09:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6769a1b2c3d4e5f6a7b80022"
+    },
+    "schemaVersion": 1,
+    "name": "Koreana BBQ Box",
+    "cuisine": [
+      "Korean",
+      "Grill"
+    ],
+    "city": "Astana",
+    "address": "Abay Ave 63, Astana",
+    "phone": "+77015553663",
+    "isOpen": true,
+    "deliveryFee": {
+      "$numberDecimal": "750.00"
+    },
+    "ratingSum": 12,
+    "ratingCount": 3,
+    "ratingAvg": 4,
+    "totalOrders": 9,
+    "menuItems": [
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8121f"
+        },
+        "name": "Beshbarmak Classic",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "4100.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81220"
+        },
+        "name": "Baursak Portion (8 pcs)",
+        "category": "Sides",
+        "price": {
+          "$numberDecimal": "1150.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81221"
+        },
+        "name": "Tashkent Tea Pot",
+        "category": "Drinks",
+        "price": {
+          "$numberDecimal": "900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81222"
+        },
+        "name": "Kuyrdak Lamb",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3700.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81223"
+        },
+        "name": "Manty Beef (5 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81224"
+        },
+        "name": "Sorpa Lamb Broth",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "1700.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81225"
+        },
+        "name": "Lamb Shashlik Skewer",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2600.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81226"
+        },
+        "name": "Beef Lula Kebab",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81227"
+        },
+        "name": "Plov Tashkent Style",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3000.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81228"
+        },
+        "name": "Lagman Hand-Pulled",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81229"
+        },
+        "name": "Margherita Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3400.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8122a"
+        },
+        "name": "Pepperoni Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8122b"
+        },
+        "name": "Double Cheeseburger",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3050.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8122c"
+        },
+        "name": "Chicken Shawarma",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "1550.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8122d"
+        },
+        "name": "Philadelphia Roll (8 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3600.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8122e"
+        },
+        "name": "Beef Ramen Bowl",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "3500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8122f"
+        },
+        "name": "Greek Salad",
+        "category": "Salads",
+        "price": {
+          "$numberDecimal": "2150.00"
+        },
+        "isAvailable": true
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-02-17T09:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6769a1b2c3d4e5f6a7b80023"
+    },
+    "schemaVersion": 1,
+    "name": "Syganak Poke & Bowls",
+    "cuisine": [
+      "Healthy",
+      "Japanese"
+    ],
+    "city": "Astana",
+    "address": "Kenesary St 22, Astana",
+    "phone": "+77015553774",
+    "isOpen": true,
+    "deliveryFee": {
+      "$numberDecimal": "650.00"
+    },
+    "ratingSum": 19,
+    "ratingCount": 4,
+    "ratingAvg": 4.75,
+    "totalOrders": 6,
+    "menuItems": [
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81230"
+        },
+        "name": "Beshbarmak Classic",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "4300.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81231"
+        },
+        "name": "Baursak Portion (8 pcs)",
+        "category": "Sides",
+        "price": {
+          "$numberDecimal": "1050.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81232"
+        },
+        "name": "Tashkent Tea Pot",
+        "category": "Drinks",
+        "price": {
+          "$numberDecimal": "900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81233"
+        },
+        "name": "Kuyrdak Lamb",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81234"
+        },
+        "name": "Manty Beef (5 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81235"
+        },
+        "name": "Sorpa Lamb Broth",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "1500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81236"
+        },
+        "name": "Lamb Shashlik Skewer",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2200.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81237"
+        },
+        "name": "Beef Lula Kebab",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2200.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81238"
+        },
+        "name": "Plov Tashkent Style",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2800.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81239"
+        },
+        "name": "Lagman Hand-Pulled",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2700.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8123a"
+        },
+        "name": "Margherita Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3100.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8123b"
+        },
+        "name": "Pepperoni Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "4000.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8123c"
+        },
+        "name": "Double Cheeseburger",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2750.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8123d"
+        },
+        "name": "Chicken Shawarma",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "1850.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8123e"
+        },
+        "name": "Philadelphia Roll (8 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3300.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8123f"
+        },
+        "name": "Beef Ramen Bowl",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "3300.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81240"
+        },
+        "name": "Greek Salad",
+        "category": "Salads",
+        "price": {
+          "$numberDecimal": "2150.00"
+        },
+        "isAvailable": true
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-02-18T09:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6769a1b2c3d4e5f6a7b80024"
+    },
+    "schemaVersion": 1,
+    "name": "Abay Pelmeni House",
+    "cuisine": [
+      "Home Food",
+      "Soups"
+    ],
+    "city": "Astana",
+    "address": "Saryarka Ave 92, Astana",
+    "phone": "+77015553885",
+    "isOpen": true,
+    "deliveryFee": {
+      "$numberDecimal": "450.00"
+    },
+    "ratingSum": 27,
+    "ratingCount": 6,
+    "ratingAvg": 4.5,
+    "totalOrders": 8,
+    "menuItems": [
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81241"
+        },
+        "name": "Beshbarmak Classic",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "4200.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81242"
+        },
+        "name": "Baursak Portion (8 pcs)",
+        "category": "Sides",
+        "price": {
+          "$numberDecimal": "1050.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81243"
+        },
+        "name": "Tashkent Tea Pot",
+        "category": "Drinks",
+        "price": {
+          "$numberDecimal": "900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81244"
+        },
+        "name": "Kuyrdak Lamb",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3700.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81245"
+        },
+        "name": "Manty Beef (5 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2600.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81246"
+        },
+        "name": "Sorpa Lamb Broth",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "1800.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81247"
+        },
+        "name": "Lamb Shashlik Skewer",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81248"
+        },
+        "name": "Beef Lula Kebab",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2200.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81249"
+        },
+        "name": "Plov Tashkent Style",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3100.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8124a"
+        },
+        "name": "Lagman Hand-Pulled",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2700.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8124b"
+        },
+        "name": "Margherita Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8124c"
+        },
+        "name": "Pepperoni Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3600.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8124d"
+        },
+        "name": "Double Cheeseburger",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2850.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8124e"
+        },
+        "name": "Chicken Shawarma",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "1450.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8124f"
+        },
+        "name": "Philadelphia Roll (8 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3300.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81250"
+        },
+        "name": "Beef Ramen Bowl",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "3300.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81251"
+        },
+        "name": "Greek Salad",
+        "category": "Salads",
+        "price": {
+          "$numberDecimal": "2050.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81252"
+        },
+        "name": "Caesar Salad",
+        "category": "Salads",
+        "price": {
+          "$numberDecimal": "2300.00"
+        },
+        "isAvailable": true
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-02-19T09:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6769a1b2c3d4e5f6a7b80025"
+    },
+    "schemaVersion": 1,
+    "name": "Roma Trattoria",
+    "cuisine": [
+      "Italian",
+      "Pizza"
+    ],
+    "city": "Astana",
+    "address": "Mangilik El Ave 99, Astana",
+    "phone": "+77015553996",
+    "isOpen": true,
+    "deliveryFee": {
+      "$numberDecimal": "850.00"
+    },
+    "ratingSum": 9,
+    "ratingCount": 2,
+    "ratingAvg": 4.5,
+    "totalOrders": 8,
+    "menuItems": [
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81253"
+        },
+        "name": "Beshbarmak Classic",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "4400.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81254"
+        },
+        "name": "Baursak Portion (8 pcs)",
+        "category": "Sides",
+        "price": {
+          "$numberDecimal": "850.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81255"
+        },
+        "name": "Tashkent Tea Pot",
+        "category": "Drinks",
+        "price": {
+          "$numberDecimal": "1200.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81256"
+        },
+        "name": "Kuyrdak Lamb",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3800.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81257"
+        },
+        "name": "Manty Beef (5 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2800.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81258"
+        },
+        "name": "Sorpa Lamb Broth",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "1400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81259"
+        },
+        "name": "Lamb Shashlik Skewer",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2500.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8125a"
+        },
+        "name": "Beef Lula Kebab",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8125b"
+        },
+        "name": "Plov Tashkent Style",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8125c"
+        },
+        "name": "Lagman Hand-Pulled",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8125d"
+        },
+        "name": "Margherita Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8125e"
+        },
+        "name": "Pepperoni Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3600.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8125f"
+        },
+        "name": "Double Cheeseburger",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2850.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81260"
+        },
+        "name": "Chicken Shawarma",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "1450.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81261"
+        },
+        "name": "Philadelphia Roll (8 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81262"
+        },
+        "name": "Beef Ramen Bowl",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "3000.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81263"
+        },
+        "name": "Greek Salad",
+        "category": "Salads",
+        "price": {
+          "$numberDecimal": "1950.00"
+        },
+        "isAvailable": true
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-02-20T09:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6769a1b2c3d4e5f6a7b80026"
+    },
+    "schemaVersion": 1,
+    "name": "Saryarka Fried Chicken",
+    "cuisine": [
+      "Fast Food",
+      "Burgers"
+    ],
+    "city": "Astana",
+    "address": "Kabanbay Batyr Ave 33, Astana",
+    "phone": "+77015554107",
+    "isOpen": true,
+    "deliveryFee": {
+      "$numberDecimal": "500.00"
+    },
+    "ratingSum": 24,
+    "ratingCount": 5,
+    "ratingAvg": 4.8,
+    "totalOrders": 8,
+    "menuItems": [
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81264"
+        },
+        "name": "Beshbarmak Classic",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "4500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81265"
+        },
+        "name": "Baursak Portion (8 pcs)",
+        "category": "Sides",
+        "price": {
+          "$numberDecimal": "1250.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81266"
+        },
+        "name": "Tashkent Tea Pot",
+        "category": "Drinks",
+        "price": {
+          "$numberDecimal": "1000.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81267"
+        },
+        "name": "Kuyrdak Lamb",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81268"
+        },
+        "name": "Manty Beef (5 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2600.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81269"
+        },
+        "name": "Sorpa Lamb Broth",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "1900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8126a"
+        },
+        "name": "Lamb Shashlik Skewer",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2600.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8126b"
+        },
+        "name": "Beef Lula Kebab",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8126c"
+        },
+        "name": "Plov Tashkent Style",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3100.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8126d"
+        },
+        "name": "Lagman Hand-Pulled",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8126e"
+        },
+        "name": "Margherita Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3400.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8126f"
+        },
+        "name": "Pepperoni Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3800.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81270"
+        },
+        "name": "Double Cheeseburger",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2750.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81271"
+        },
+        "name": "Chicken Shawarma",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "1850.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81272"
+        },
+        "name": "Philadelphia Roll (8 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3200.00"
+        },
+        "isAvailable": true
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-02-21T09:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6769a1b2c3d4e5f6a7b80027"
+    },
+    "schemaVersion": 1,
+    "name": "Hanoi Pho Kitchen",
+    "cuisine": [
+      "Vietnamese",
+      "Soups"
+    ],
+    "city": "Astana",
+    "address": "Turan Ave 16, Astana",
+    "phone": "+77015554218",
+    "isOpen": true,
+    "deliveryFee": {
+      "$numberDecimal": "700.00"
+    },
+    "ratingSum": 14,
+    "ratingCount": 3,
+    "ratingAvg": 4.67,
+    "totalOrders": 4,
+    "menuItems": [
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81273"
+        },
+        "name": "Beshbarmak Classic",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "4300.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81274"
+        },
+        "name": "Baursak Portion (8 pcs)",
+        "category": "Sides",
+        "price": {
+          "$numberDecimal": "750.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81275"
+        },
+        "name": "Tashkent Tea Pot",
+        "category": "Drinks",
+        "price": {
+          "$numberDecimal": "900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81276"
+        },
+        "name": "Kuyrdak Lamb",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81277"
+        },
+        "name": "Manty Beef (5 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2400.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81278"
+        },
+        "name": "Sorpa Lamb Broth",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "1900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81279"
+        },
+        "name": "Lamb Shashlik Skewer",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2300.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8127a"
+        },
+        "name": "Beef Lula Kebab",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2300.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8127b"
+        },
+        "name": "Plov Tashkent Style",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3100.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8127c"
+        },
+        "name": "Lagman Hand-Pulled",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8127d"
+        },
+        "name": "Margherita Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3000.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8127e"
+        },
+        "name": "Pepperoni Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3800.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8127f"
+        },
+        "name": "Double Cheeseburger",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2950.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81280"
+        },
+        "name": "Chicken Shawarma",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "1850.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81281"
+        },
+        "name": "Philadelphia Roll (8 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3600.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81282"
+        },
+        "name": "Beef Ramen Bowl",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "3300.00"
+        },
+        "isAvailable": true
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-02-22T09:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6769a1b2c3d4e5f6a7b80028"
+    },
+    "schemaVersion": 1,
+    "name": "Respublika Pastry House",
+    "cuisine": [
+      "Bakery",
+      "Desserts"
+    ],
+    "city": "Astana",
+    "address": "Dostyk St 55, Astana",
+    "phone": "+77015554329",
+    "isOpen": true,
+    "deliveryFee": {
+      "$numberDecimal": "500.00"
+    },
+    "ratingSum": 19,
+    "ratingCount": 4,
+    "ratingAvg": 4.75,
+    "totalOrders": 7,
+    "menuItems": [
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81283"
+        },
+        "name": "Beshbarmak Classic",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "4000.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81284"
+        },
+        "name": "Baursak Portion (8 pcs)",
+        "category": "Sides",
+        "price": {
+          "$numberDecimal": "1150.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81285"
+        },
+        "name": "Tashkent Tea Pot",
+        "category": "Drinks",
+        "price": {
+          "$numberDecimal": "1000.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81286"
+        },
+        "name": "Kuyrdak Lamb",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3800.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81287"
+        },
+        "name": "Manty Beef (5 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2700.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81288"
+        },
+        "name": "Sorpa Lamb Broth",
+        "category": "Soups",
+        "price": {
+          "$numberDecimal": "1900.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81289"
+        },
+        "name": "Lamb Shashlik Skewer",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8128a"
+        },
+        "name": "Beef Lula Kebab",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2500.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8128b"
+        },
+        "name": "Plov Tashkent Style",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3000.00"
+        },
+        "isAvailable": false
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8128c"
+        },
+        "name": "Lagman Hand-Pulled",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2500.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8128d"
+        },
+        "name": "Margherita Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3100.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8128e"
+        },
+        "name": "Pepperoni Pizza 30cm",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3600.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b8128f"
+        },
+        "name": "Double Cheeseburger",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "2850.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81290"
+        },
+        "name": "Chicken Shawarma",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "1550.00"
+        },
+        "isAvailable": true
+      },
+      {
+        "itemId": {
+          "$oid": "6769a1b2c3d4e5f6a7b81291"
+        },
+        "name": "Philadelphia Roll (8 pcs)",
+        "category": "Main",
+        "price": {
+          "$numberDecimal": "3200.00"
+        },
+        "isAvailable": true
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-02-23T09:00:00.000Z"
+    }
+  }
+]

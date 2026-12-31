@@ -1,0 +1,14 @@
+{
+  "name": "food-delivery-astana-midterm",
+  "version": "1.0.0",
+  "description": "Astana Food Delivery Platform — MongoDB Midterm Project (Advanced Databases NoSQL, SE-2521)",
+  "main": "app/index.js",
+  "scripts": {
+    "generate-data": "node data/generate_data.js",
+    "start": "node app/index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "mongodb": "^6.15.0"
+  }
+}
