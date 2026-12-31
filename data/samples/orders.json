@@ -1,11 +1,9 @@
 {
-  "_id": {
-     "$oid": "6769a1b2c3d4e5f6a7b80301" 
-    },
+  "_id": { "$oid": "6769a1b2c3d4e5f6a7b80301" },
   "schemaVersion": 1,
   "customer": {
     "_id": { "$oid": "6769a1b2c3d4e5f6a7b80101" },
-    "fullName": "Aidos Jambulatov",
+    "fullName": "Alisher Saparov",
     "phone": "+77072223344"
   },
   "restaurant": {
@@ -27,32 +25,20 @@
     {
       "itemId": { "$oid": "6769a1b2c3d4e5f6a7b81001" },
       "name": "Beshbarmak Classic",
-      "unitPrice": { 
-        "$numberDecimal": "4200.00" 
-      },
+      "unitPrice": { "$numberDecimal": "4200.00" },
       "quantity": 1
     },
     {
       "itemId": { "$oid": "6769a1b2c3d4e5f6a7b81002" },
       "name": "Baursak Portion (8 pcs)",
-      "unitPrice": { 
-        "$numberDecimal": "950.00" 
-      },
+      "unitPrice": { "$numberDecimal": "950.00" },
       "quantity": 2
     }
   ],
-  "deliveryFee": {
-    "$numberDecimal": "600.00" 
-  },
-  "totalPrice": { 
-    "$numberDecimal": "6700.00" 
-  },
+  "deliveryFee": { "$numberDecimal": "600.00" },
+  "totalPrice": { "$numberDecimal": "6700.00" },
   "status": "on_the_way",
   "rating": null,
-  "createdAt": { 
-    "$date": "2026-12-23T13:10:00Z" 
-  },
-  "updatedAt": { 
-    "$date": "2026-12-23T13:28:00Z" 
-  }
+  "createdAt": { "$date": "2026-12-23T13:10:00Z" },
+  "updatedAt": { "$date": "2026-12-23T13:28:00Z" }
 }
